@@ -1,0 +1,3 @@
+//MO076-077.TXT ANA00076 TO ANA00077
+CONSUL		TAR	998	nouvelle taille enregistrement : 998
+CONSUL	répomedica	RUB+		répomedica est une nouvelle rubrique

@@ -1,0 +1,3 @@
+//MO068-069.TXT ANA00068 TO ANA00069
+MEDCIN		TAR	272	nouvelle taille enregistrement : 272
+MEDCIN	TELFIXE	RUB+		TELFIXE est une nouvelle rubrique

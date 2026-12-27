@@ -1,0 +1,4 @@
+//MO147-148.TXT ANA00147 TO ANA00148
+EXAMEN		TAR	1076	nouvelle taille enregistrement : 1076
+EXAMEN	CULTUR	TAI+	150	la rubrique CULTUR a comme nouvelle taille 201 au lieu de 51
+EXAMEN	CONCLUSION	TAI+	150	la rubrique CONCLUSION a comme nouvelle taille 201 au lieu de 51

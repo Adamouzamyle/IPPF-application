@@ -1,0 +1,3 @@
+//MO111-112.TXT ANA00111 TO ANA00112
+SOCIETE		TAR	135	nouvelle taille enregistrement : 135
+SOCIETE	Autre1	CNW	Entier sur 4 octets$Chaîne	la rubrique Autre1 a pour nouveau type Entier sur 4 octets

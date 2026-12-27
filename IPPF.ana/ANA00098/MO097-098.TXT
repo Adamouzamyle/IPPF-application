@@ -1,0 +1,5 @@
+//MO097-098.TXT ANA00097 TO ANA00098
+NFS		TAR	404	nouvelle taille enregistrement : 404
+NFS	IDNFS	NNR	IDANAHEMATIE	ATTENTION : la clé IDANAHEMATIE a pour nouveau nom IDNFS
+NFS	Date	RUB+		Date est une nouvelle clé
+NFS	Date	RRN		

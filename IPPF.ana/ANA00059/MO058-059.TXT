@@ -1,0 +1,3 @@
+//MO058-059.TXT ANA00058 TO ANA00059
+PATIEN		TAR	1092	nouvelle taille enregistrement : 1092
+PATIEN	SEX	RUB+		SEX est une nouvelle rubrique

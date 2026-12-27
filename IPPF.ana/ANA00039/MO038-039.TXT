@@ -1,0 +1,14 @@
+//MO038-039.TXT ANA00038 TO ANA00039
+PATIEN		TAR	1090	nouvelle taille enregistrement : 1090
+PATIEN	NIN	RUB+		NIN est une nouvelle rubrique
+PATIEN	GROUPESANGIN	RUB+		GROUPESANGIN est une nouvelle rubrique
+PATIEN	DATENAISSANCE	RUB+		DATENAISSANCE est une nouvelle rubrique
+PATIEN	AGE1	RUB+		AGE1 est une nouvelle rubrique
+PATIEN	SITUATIONFAMILLE	RUB+		SITUATIONFAMILLE est une nouvelle rubrique
+PATIEN	PROFESSION	RUB+		PROFESSION est une nouvelle rubrique
+PATIEN	NUMEROASSURANCE	RUB+		NUMEROASSURANCE est une nouvelle rubrique
+PATIEN	SOCIETE	RUB+		SOCIETE est une nouvelle rubrique
+PATIEN	Antécédent_Médicaux	RUB+		Antécédent_Médicaux est une nouvelle rubrique
+PATIEN	Antécédent_FAMILLE	RUB+		Antécédent_FAMILLE est une nouvelle rubrique
+PATIEN	Antécédent_Chirurgicaux	RUB+		Antécédent_Chirurgicaux est une nouvelle rubrique
+PATIEN	AUTRE_Antécédent	RUB+		AUTRE_Antécédent est une nouvelle rubrique

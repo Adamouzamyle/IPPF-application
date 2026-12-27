@@ -1,0 +1,3 @@
+//MO206-207.TXT ANA00206 TO ANA00207
+CONSUL		TAR	3290	nouvelle taille enregistrement : 3290
+CONSUL	TAILLEE	CNW	Réel sur 8 octets$Entier sur 4 octets	la rubrique TAILLEE a pour nouveau type Réel sur 8 octets

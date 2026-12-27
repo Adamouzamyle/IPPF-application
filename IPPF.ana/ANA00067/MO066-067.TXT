@@ -1,0 +1,4 @@
+//MO066-067.TXT ANA00066 TO ANA00067
+CONSUL		TAR	783	nouvelle taille enregistrement : 783
+CONSUL	OBSERVATIONMEDCIN	RUB+		OBSERVATIONMEDCIN est une nouvelle rubrique
+CONSUL	SERVICES	RUB+		SERVICES est une nouvelle rubrique

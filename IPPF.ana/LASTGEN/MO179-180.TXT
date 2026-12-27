@@ -1,0 +1,5 @@
+//MO179-180.TXT ANA00179 TO ANA00180
+ECBEPV		TAR	1406	nouvelle taille enregistrement : 1406
+ECBEPV	Date	RUB+		Date est une nouvelle rubrique
+ECBEPV	MAT	RUB+		MAT est une nouvelle rubrique
+ECBEPV	Date	RUB-		la rubrique Date est supprimée

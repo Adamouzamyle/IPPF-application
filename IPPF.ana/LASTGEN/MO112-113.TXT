@@ -1,0 +1,5 @@
+//MO112-113.TXT ANA00112 TO ANA00113
+SOCIETE		TAR	127	nouvelle taille enregistrement : 127
+SOCIETE		IDE-*		fichier sans identifiant
+SOCIETE	SOCIETE	CLEU*		la rubrique SOCIETE est maintenant une clé
+SOCIETE	IDPAIEMENT	RUB-		la clé IDPAIEMENT est supprimée

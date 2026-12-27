@@ -1,0 +1,3 @@
+//MO138-139.TXT ANA00138 TO ANA00139
+TYPEECBU		NFI		nouveau fichier
+Contrainte_TYPEECBU_ECBU		NWL	TYPEECBU (LIBELE) et ECBU (LIBELE)	Nouvelle liaison entre les fichiers TYPEECBU (LIBELE) et ECBU (LIBELE)

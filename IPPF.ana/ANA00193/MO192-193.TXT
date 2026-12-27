@@ -1,0 +1,5 @@
+//MO192-193.TXT ANA00192 TO ANA00193
+KAOP		TAR	1280	nouvelle taille enregistrement : 1280
+KAOP	Date	RUB+		Date est une nouvelle clé
+KAOP	MAT	RUB+		MAT est une nouvelle clé
+KAOP	Date	RRN		

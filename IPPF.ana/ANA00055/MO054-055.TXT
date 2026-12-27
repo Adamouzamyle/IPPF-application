@@ -1,0 +1,3 @@
+//MO054-055.TXT ANA00054 TO ANA00055
+PATIEN		TAR	1041	nouvelle taille enregistrement : 1041
+PATIEN	sexe	RUB+		sexe est une nouvelle rubrique

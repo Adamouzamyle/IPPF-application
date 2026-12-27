@@ -1,0 +1,4 @@
+//MO125-126.TXT ANA00125 TO ANA00126
+CONSUL		TAR	957	nouvelle taille enregistrement : 957
+CONSUL	NMAT	RUB-		la clé NMAT est supprimée
+Contrainte_PATIEN_CONSUL		DEL	PATIEN (NMAT) et CONSUL (NMAT)	Liaison supprimée entre les fichiers PATIEN (NMAT) et CONSUL (NMAT)

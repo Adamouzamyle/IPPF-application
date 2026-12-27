@@ -1,0 +1,4 @@
+//MO049-050.TXT ANA00049 TO ANA00050
+PATIEN		TAR	1041	nouvelle taille enregistrement : 1041
+PATIEN	NIN	RUB+		NIN est une nouvelle rubrique
+PATIEN	SEX	RUB+		SEX est une nouvelle rubrique

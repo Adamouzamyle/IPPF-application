@@ -1,0 +1,4 @@
+//MO144-145.TXT ANA00144 TO ANA00145
+EXAMEN		TAR	876	nouvelle taille enregistrement : 876
+EXAMEN	CONCLUSION	RUB+		CONCLUSION est une nouvelle rubrique
+EXAMEN	CULTUR	RUB+		CULTUR est une nouvelle rubrique

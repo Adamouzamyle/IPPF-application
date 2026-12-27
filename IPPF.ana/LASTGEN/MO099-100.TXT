@@ -1,0 +1,5 @@
+//MO099-100.TXT ANA00099 TO ANA00100
+ANAHEMATIE		TAR	323	nouvelle taille enregistrement : 323
+ANAHEMATIE	RESULTAT	CNW	Chaîne$Monétaire	la rubrique RESULTAT a pour nouveau type Chaîne
+NFS		TAR	445	nouvelle taille enregistrement : 445
+NFS	RESULTAT	CNW	Chaîne$Monétaire	la rubrique RESULTAT a pour nouveau type Chaîne

@@ -1,0 +1,3 @@
+//MO101-102.TXT ANA00101 TO ANA00102
+NFS		TAR	445	nouvelle taille enregistrement : 445
+NFS	RESULTA	RUB+		RESULTA est une nouvelle rubrique

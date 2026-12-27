@@ -1,0 +1,3 @@
+//MO077-078.TXT ANA00077 TO ANA00078
+CONSUL		TAR	951	nouvelle taille enregistrement : 951
+CONSUL	répomedica	CNW	Entier non signé sur 4 octets$Chaîne	la rubrique répomedica a pour nouveau type Entier non signé sur 4 octets

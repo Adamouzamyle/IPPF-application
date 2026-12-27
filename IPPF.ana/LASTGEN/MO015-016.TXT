@@ -1,0 +1,3 @@
+//MO015-016.TXT ANA00015 TO ANA00016
+EXEMENTMEDICAL		TAR	303	nouvelle taille enregistrement : 303
+EXEMENTMEDICAL	TYPEXAMENT	RUB+		TYPEXAMENT est une nouvelle rubrique

@@ -1,0 +1,6 @@
+//MO048-049.TXT ANA00048 TO ANA00049
+RENDEZVOUS		TAR	202	nouvelle taille enregistrement : 202
+RENDEZVOUS	IDPATIEN	RUB+		IDPATIEN est une nouvelle clé
+Contrainte_PATIEN_EXAMEN		NWL	PATIEN (NMAT) et EXAMEN (NMAT)	Nouvelle liaison entre les fichiers PATIEN (NMAT) et EXAMEN (NMAT)
+Contrainte_PATIEN_CONSUL		NWL	PATIEN (NMAT) et CONSUL (NMAT)	Nouvelle liaison entre les fichiers PATIEN (NMAT) et CONSUL (NMAT)
+Contrainte_PATIEN_RENDEZVOUS		NWL	PATIEN (IDPATIEN) et RENDEZVOUS (IDPATIEN)	Nouvelle liaison entre les fichiers PATIEN (IDPATIEN) et RENDEZVOUS (IDPATIEN)

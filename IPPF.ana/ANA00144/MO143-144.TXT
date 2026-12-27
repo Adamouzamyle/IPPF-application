@@ -1,0 +1,4 @@
+//MO143-144.TXT ANA00143 TO ANA00144
+ECBU		FIC-	ECBU	Fichier supprimé ECBU
+TYPECBU		FIC-	TYPECBU	Fichier supprimé TYPECBU
+Contrainte_TYPECBU_ECBU		DEL	TYPECBU (LIBELE) et ECBU (LIBELE)	Liaison supprimée entre les fichiers TYPECBU (LIBELE) et ECBU (LIBELE)

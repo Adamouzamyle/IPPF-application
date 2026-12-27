@@ -1,0 +1,4 @@
+//MO071-072.TXT ANA00071 TO ANA00072
+CONSUL		TAR	844	nouvelle taille enregistrement : 844
+CONSUL	partener	RUB+		partener est une nouvelle rubrique
+CONSUL	Glycemi	RUB+		Glycemi est une nouvelle rubrique

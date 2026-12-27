@@ -1,0 +1,7 @@
+//MO205-206.TXT ANA00205 TO ANA00206
+CONSUL		TAR	3286	nouvelle taille enregistrement : 3286
+CONSUL	TENSION	RUB+		TENSION est une nouvelle rubrique
+CONSUL	Poid	RUB+		Poid est une nouvelle rubrique
+CONSUL	TAILLEE	RUB+		TAILLEE est une nouvelle rubrique
+CONSUL	TEMPERA	RUB+		TEMPERA est une nouvelle rubrique
+CONSUL	PRESION	RUB+		PRESION est une nouvelle rubrique

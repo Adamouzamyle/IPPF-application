@@ -1,0 +1,2 @@
+//MO207-208.TXT ANA00207 TO ANA00208
+CONSUL	TENSION	CNW	Réel sur 4 octets$Entier sur 4 octets	la rubrique TENSION a pour nouveau type Réel sur 4 octets

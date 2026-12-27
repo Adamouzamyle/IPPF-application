@@ -1,0 +1,10 @@
+//MO002-003.TXT ANA00002 TO ANA00003
+PATIENT		NNF*	Client	nouveau nom PATIENT
+PATIENT		TAR	970	nouvelle taille enregistrement : 970
+PATIENT	NMATRICULE	NNR	NuméroInterneClient	ATTENTION : la clé NuméroInterneClient a pour nouveau nom NMATRICULE
+PATIENT	AdresseSuite	RUB-		la rubrique AdresseSuite est supprimée
+PATIENT	Téléphone	RUB-		la clé Téléphone est supprimée
+PATIENT	Fax	RUB-		la clé Fax est supprimée
+PATIENT	ARappeler	RUB-		la rubrique ARappeler est supprimée
+PATIENT	AdresseIP	RUB-		la rubrique AdresseIP est supprimée
+PATIENT		FRN		

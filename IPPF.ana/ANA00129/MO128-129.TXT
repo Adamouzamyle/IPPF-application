@@ -1,0 +1,4 @@
+//MO128-129.TXT ANA00128 TO ANA00129
+NFS		TAR	555	nouvelle taille enregistrement : 555
+NFS	IDPATIEN	RUB+		IDPATIEN est une nouvelle clé
+Contrainte_PATIEN_NFS		NWL	PATIEN (IDPATIEN) et NFS (IDPATIEN)	Nouvelle liaison entre les fichiers PATIEN (IDPATIEN) et NFS (IDPATIEN)

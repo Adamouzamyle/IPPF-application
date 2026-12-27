@@ -1,0 +1,4 @@
+//MO200-201.TXT ANA00200 TO ANA00201
+ANTECEDENT	MEDICAUX	CLEN*		la rubrique MEDICAUX est maintenant une clé
+ANTECEDENT	CHIRURGICAUX	CLEN*		la rubrique CHIRURGICAUX est maintenant une clé
+ANTECEDENT	FAMILIAUX	CLEN*		la rubrique FAMILIAUX est maintenant une clé

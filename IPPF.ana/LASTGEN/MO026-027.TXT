@@ -1,0 +1,6 @@
+//MO026-027.TXT ANA00026 TO ANA00027
+ORDONNANCE		TAR	286	nouvelle taille enregistrement : 286
+ORDONNANCE	VERSEMENT	RUB+		VERSEMENT est une nouvelle rubrique
+ORDONNANCE	MONTANT	RUB+		MONTANT est une nouvelle rubrique
+CONSULTATION		TAR	341	nouvelle taille enregistrement : 341
+CONSULTATION	VERSEMENT	CNW	Entier non signé sur 4 octets$Chaîne	la rubrique VERSEMENT a pour nouveau type Entier non signé sur 4 octets

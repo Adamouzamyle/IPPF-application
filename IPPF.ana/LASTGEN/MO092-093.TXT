@@ -1,0 +1,3 @@
+//MO092-093.TXT ANA00092 TO ANA00093
+CONSUL		TAR	957	nouvelle taille enregistrement : 957
+CONSUL	VERSEMENT	CNW	Monétaire$Entier non signé sur 4 octets	la rubrique VERSEMENT a pour nouveau type Monétaire

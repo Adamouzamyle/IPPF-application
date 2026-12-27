@@ -1,0 +1,5 @@
+//MO091-092.TXT ANA00091 TO ANA00092
+EXAMEN		TAR	572	nouvelle taille enregistrement : 572
+EXAMEN	PRESCRIPTEUR	RUB+		PRESCRIPTEUR est une nouvelle rubrique
+ANAHEMATIE		TAR	282	nouvelle taille enregistrement : 282
+ANAHEMATIE	SEX	RUB+		SEX est une nouvelle rubrique

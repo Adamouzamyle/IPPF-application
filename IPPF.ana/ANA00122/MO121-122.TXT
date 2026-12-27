@@ -1,0 +1,3 @@
+//MO121-122.TXT ANA00121 TO ANA00122
+ANAHEMATIE		TAR	323	nouvelle taille enregistrement : 323
+ANAHEMATIE	TARIF	RUB-		la rubrique TARIF est supprimée

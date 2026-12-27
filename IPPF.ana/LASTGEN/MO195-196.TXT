@@ -1,0 +1,4 @@
+//MO195-196.TXT ANA00195 TO ANA00196
+VENTEPHARMACIE		TAR	343	nouvelle taille enregistrement : 343
+VENTEPHARMACIE	Date	RUB+		Date est une nouvelle clé
+VENTEPHARMACIE	Date	RRN		

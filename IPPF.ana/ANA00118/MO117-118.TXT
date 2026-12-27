@@ -1,0 +1,7 @@
+//MO117-118.TXT ANA00117 TO ANA00118
+CAISE		TAR	316	nouvelle taille enregistrement : 316
+CAISE	Date	RUB+		Date est une nouvelle rubrique
+CAISE	OPERATION	RUB+		OPERATION est une nouvelle rubrique
+CAISE	TYPEOPERATION	RUB+		TYPEOPERATION est une nouvelle rubrique
+CAISE	NUMREF	RUB-		la rubrique NUMREF est supprimée
+CAISE	Date	RRN		

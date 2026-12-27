@@ -1,0 +1,4 @@
+//MO145-146.TXT ANA00145 TO ANA00146
+EXAMEN		TAR	674	nouvelle taille enregistrement : 674
+EXAMEN	CONCLUSION	RUB-		la rubrique CONCLUSION est supprimée
+EXAMEN	CULTUR	RUB-		la rubrique CULTUR est supprimée

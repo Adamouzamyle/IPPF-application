@@ -1,0 +1,8 @@
+//MO070-071.TXT ANA00070 TO ANA00071
+ANALYSE		TAR	231	nouvelle taille enregistrement : 231
+ANALYSE	REFERENCE	RUB+		REFERENCE est une nouvelle rubrique
+ANALYSE	UNITE	RUB+		UNITE est une nouvelle rubrique
+ANALYSE	CATEGORIE	RUB+		CATEGORIE est une nouvelle rubrique
+EXAMEN		TAR	512	nouvelle taille enregistrement : 512
+EXAMEN	REFERENCE	RUB+		REFERENCE est une nouvelle rubrique
+EXAMEN	UNITE	RUB+		UNITE est une nouvelle rubrique

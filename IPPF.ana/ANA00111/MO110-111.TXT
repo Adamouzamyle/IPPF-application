@@ -1,0 +1,5 @@
+//MO110-111.TXT ANA00110 TO ANA00111
+SOCIETE		NNF*	PAIEMENT	nouveau nom SOCIETE
+SOCIETE		TAR	182	nouvelle taille enregistrement : 182
+SOCIETE	Autre1	RUB+		Autre1 est une nouvelle rubrique
+SOCIETE		FRN		

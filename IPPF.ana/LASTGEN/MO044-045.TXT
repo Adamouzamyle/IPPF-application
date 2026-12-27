@@ -1,0 +1,3 @@
+//MO044-045.TXT ANA00044 TO ANA00045
+PATIEN		TAR	939	nouvelle taille enregistrement : 939
+PATIEN	NIN	RUB-		la rubrique NIN est supprimée

@@ -1,0 +1,3 @@
+//MO115-116.TXT ANA00115 TO ANA00116
+CONSUL		TAR	1019	nouvelle taille enregistrement : 1019
+CONSUL	VERSEMENT2	RUB+		VERSEMENT2 est une nouvelle rubrique

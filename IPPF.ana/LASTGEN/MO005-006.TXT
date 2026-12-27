@@ -1,0 +1,21 @@
+//MO005-006.TXT ANA00005 TO ANA00006
+Règlement		TAR	165	nouvelle taille enregistrement : 165
+Règlement	NMATRICULE	RUB+		NMATRICULE est une nouvelle clé
+AgendaEvénement		TAR	925	nouvelle taille enregistrement : 925
+AgendaEvénement	NMATRICULE	RUB+		NMATRICULE est une nouvelle clé
+ANALYSE		TAR	253	nouvelle taille enregistrement : 253
+ANALYSE	NMATRICULE	RUB+		NMATRICULE est une nouvelle clé
+ANALYSE	LIBELEANALYSE	RUB+		LIBELEANALYSE est une nouvelle clé
+CONSULTATION		TAR	719	nouvelle taille enregistrement : 719
+CONSULTATION	NMATRICULE	RUB+		NMATRICULE est une nouvelle clé
+CONSULTATION	LIBESERVICE	RUB+		LIBESERVICE est une nouvelle clé
+SERVICE	LIBESERVICE	CLEU*		la rubrique LIBESERVICE est maintenant une clé
+ORDONNANCE		NFI		nouveau fichier
+Contrainte_PATIENT_CONSULTATION		NWL	PATIENT (NMATRICULE) et CONSULTATION (NMATRICULE)	Nouvelle liaison entre les fichiers PATIENT (NMATRICULE) et CONSULTATION (NMATRICULE)
+Contrainte_PATIENT_ANALYSE		NWL	PATIENT (NMATRICULE) et ANALYSE (NMATRICULE)	Nouvelle liaison entre les fichiers PATIENT (NMATRICULE) et ANALYSE (NMATRICULE)
+Contrainte_PATIENT_Règlement		NWL	PATIENT (NMATRICULE) et Règlement (NMATRICULE)	Nouvelle liaison entre les fichiers PATIENT (NMATRICULE) et Règlement (NMATRICULE)
+Contrainte_PATIENT_AgendaEvénement		NWL	PATIENT (NMATRICULE) et AgendaEvénement (NMATRICULE)	Nouvelle liaison entre les fichiers PATIENT (NMATRICULE) et AgendaEvénement (NMATRICULE)
+Contrainte_TYPEANALYSE_ANALYSE		NWL	TYPEANALYSE (LIBELEANALYSE) et ANALYSE (LIBELEANALYSE)	Nouvelle liaison entre les fichiers TYPEANALYSE (LIBELEANALYSE) et ANALYSE (LIBELEANALYSE)
+Contrainte_SERVICE_CONSULTATION		NWL	SERVICE (LIBESERVICE) et CONSULTATION (LIBESERVICE)	Nouvelle liaison entre les fichiers SERVICE (LIBESERVICE) et CONSULTATION (LIBESERVICE)
+Contrainte_PATIENT_ORDONNANCE		NWL	PATIENT (NMATRICULE) et ORDONNANCE (NMATRICULE)	Nouvelle liaison entre les fichiers PATIENT (NMATRICULE) et ORDONNANCE (NMATRICULE)
+ORDONNANCE	DATECONSULT	RRN		

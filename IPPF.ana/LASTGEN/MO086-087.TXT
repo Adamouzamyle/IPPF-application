@@ -1,0 +1,3 @@
+//MO086-087.TXT ANA00086 TO ANA00087
+ORDONNANCE		TAR	292	nouvelle taille enregistrement : 292
+ORDONNANCE	MEDOC	RUB+		MEDOC est une nouvelle rubrique

@@ -1,0 +1,2 @@
+//MO159-160.TXT ANA00159 TO ANA00160
+EXAMEN	NMAT	CLEN*		la rubrique NMAT est maintenant une clé

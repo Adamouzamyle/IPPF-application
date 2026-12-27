@@ -1,0 +1,3 @@
+//MO039-040.TXT ANA00039 TO ANA00040
+PATIEN		TAR	1041	nouvelle taille enregistrement : 1041
+PATIEN	AGE1	CNW	Entier non signé sur 2 octets$Chaîne	la rubrique AGE1 a pour nouveau type Entier non signé sur 2 octets

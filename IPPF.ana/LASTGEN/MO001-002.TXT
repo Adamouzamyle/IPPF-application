@@ -1,0 +1,7 @@
+//MO001-002.TXT ANA00001 TO ANA00002
+ANALYSE		NFI		nouveau fichier
+TYPEANALYSE		NFI		nouveau fichier
+Commande		FIC-	Commande	Fichier supprimé Commande
+Fournisseur		FIC-	Fournisseur	Fichier supprimé Fournisseur
+Client_Commande		DEL	Client (IDClient) et Commande (IDClient)	Liaison supprimée entre les fichiers Client (IDClient) et Commande (IDClient)
+ANALYSE	Date	RRN		

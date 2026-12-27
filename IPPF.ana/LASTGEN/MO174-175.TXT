@@ -1,0 +1,3 @@
+//MO174-175.TXT ANA00174 TO ANA00175
+TYPECBE		TAR	119	nouvelle taille enregistrement : 119
+TYPECBE	SIG	RUB-		la rubrique SIG est supprimée

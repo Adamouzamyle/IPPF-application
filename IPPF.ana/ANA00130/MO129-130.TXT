@@ -1,0 +1,7 @@
+//MO129-130.TXT ANA00129 TO ANA00130
+ORDONNANCE		TAR	300	nouvelle taille enregistrement : 300
+ORDONNANCE	NMAT	CLE-*		la rubrique NMAT n'est plus une clé
+ORDONNANCE	IDPATIEN	RUB+		IDPATIEN est une nouvelle clé
+RENDEZVOUS	NMAT	CLE-*		la rubrique NMAT n'est plus une clé
+Contrainte_PATIEN_ORDONNANCE		NWL	PATIEN (IDPATIEN) et ORDONNANCE (IDPATIEN)	Nouvelle liaison entre les fichiers PATIEN (IDPATIEN) et ORDONNANCE (IDPATIEN)
+Contrainte_PATIEN_ORDONNANCE		DEL	PATIEN (NMAT) et ORDONNANCE (NMAT)	Liaison supprimée entre les fichiers PATIEN (NMAT) et ORDONNANCE (NMAT)

@@ -1,0 +1,4 @@
+//MO190-191.TXT ANA00190 TO ANA00191
+PV		TAR	1744	nouvelle taille enregistrement : 1744
+PV	CULTURMYCOBACTERIOLOGIQUE	TAI+	450	la rubrique CULTURMYCOBACTERIOLOGIQUE a comme nouvelle taille 501 au lieu de 51
+PV	COCLUSIONPV	TAI+	450	la rubrique COCLUSIONPV a comme nouvelle taille 501 au lieu de 51

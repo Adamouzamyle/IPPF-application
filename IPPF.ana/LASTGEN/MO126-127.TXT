@@ -1,0 +1,5 @@
+//MO126-127.TXT ANA00126 TO ANA00127
+CONSUL		TAR	1017	nouvelle taille enregistrement : 1017
+CONSUL	NMAT	RUB+		NMAT est une nouvelle rubrique
+CONSUL	IDPATIEN	RUB+		IDPATIEN est une nouvelle clé
+Contrainte_PATIEN_CONSUL		NWL	PATIEN (IDPATIEN) et CONSUL (IDPATIEN)	Nouvelle liaison entre les fichiers PATIEN (IDPATIEN) et CONSUL (IDPATIEN)

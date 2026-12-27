@@ -1,0 +1,40 @@
+//MO131-132.TXT ANA00131 TO ANA00132
+ANALYSE		BASE		La base du fichier est passée de HFSQL Classic à HFSQL Client/Serveur
+ANALYSE		FCNX+	Connexion à 'SERVEURIPPF'	
+TYPEANALYSE		BASE		La base du fichier est passée de HFSQL Classic à HFSQL Client/Serveur
+TYPEANALYSE		FCNX+	Connexion à 'SERVEURIPPF'	
+ORDONNANCE		BASE		La base du fichier est passée de HFSQL Classic à HFSQL Client/Serveur
+ORDONNANCE		FCNX+	Connexion à 'SERVEURIPPF'	
+PATIEN		BASE		La base du fichier est passée de HFSQL Classic à HFSQL Client/Serveur
+PATIEN		FCNX+	Connexion à 'SERVEURIPPF'	
+RENDEZVOUS		BASE		La base du fichier est passée de HFSQL Classic à HFSQL Client/Serveur
+RENDEZVOUS		FCNX+	Connexion à 'SERVEURIPPF'	
+CONSUL		BASE		La base du fichier est passée de HFSQL Classic à HFSQL Client/Serveur
+CONSUL		FCNX+	Connexion à 'SERVEURIPPF'	
+EXAMEN		BASE		La base du fichier est passée de HFSQL Classic à HFSQL Client/Serveur
+EXAMEN		FCNX+	Connexion à 'SERVEURIPPF'	
+MEDCIN		BASE		La base du fichier est passée de HFSQL Classic à HFSQL Client/Serveur
+MEDCIN		FCNX+	Connexion à 'SERVEURIPPF'	
+MEDOC		BASE		La base du fichier est passée de HFSQL Classic à HFSQL Client/Serveur
+MEDOC		FCNX+	Connexion à 'SERVEURIPPF'	
+ECHOGRAPH		BASE		La base du fichier est passée de HFSQL Classic à HFSQL Client/Serveur
+ECHOGRAPH		FCNX+	Connexion à 'SERVEURIPPF'	
+SERVICES		BASE		La base du fichier est passée de HFSQL Classic à HFSQL Client/Serveur
+SERVICES		FCNX+	Connexion à 'SERVEURIPPF'	
+PLANIFICATION		BASE		La base du fichier est passée de HFSQL Classic à HFSQL Client/Serveur
+PLANIFICATION		FCNX+	Connexion à 'SERVEURIPPF'	
+TYPANAHEMATIE		BASE		La base du fichier est passée de HFSQL Classic à HFSQL Client/Serveur
+TYPANAHEMATIE		FCNX+	Connexion à 'SERVEURIPPF'	
+ANAHEMATIE		BASE		La base du fichier est passée de HFSQL Classic à HFSQL Client/Serveur
+ANAHEMATIE		FCNX+	Connexion à 'SERVEURIPPF'	
+POSOLOGIE		BASE		La base du fichier est passée de HFSQL Classic à HFSQL Client/Serveur
+POSOLOGIE		FCNX+	Connexion à 'SERVEURIPPF'	
+NFS		BASE		La base du fichier est passée de HFSQL Classic à HFSQL Client/Serveur
+NFS		FCNX+	Connexion à 'SERVEURIPPF'	
+MOTIFCONSULTATION		BASE		La base du fichier est passée de HFSQL Classic à HFSQL Client/Serveur
+MOTIFCONSULTATION		FCNX+	Connexion à 'SERVEURIPPF'	
+SOCIETE		BASE		La base du fichier est passée de HFSQL Classic à HFSQL Client/Serveur
+SOCIETE		FCNX+	Connexion à 'SERVEURIPPF'	
+CAISE		BASE		La base du fichier est passée de HFSQL Classic à HFSQL Client/Serveur
+CAISE		FCNX+	Connexion à 'SERVEURIPPF'	
+Connexion à 'SERVEURIPPF'		CNX+		

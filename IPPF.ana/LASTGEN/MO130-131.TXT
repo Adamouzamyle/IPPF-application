@@ -1,0 +1,3 @@
+//MO130-131.TXT ANA00130 TO ANA00131
+EXAMEN		TAR	674	nouvelle taille enregistrement : 674
+EXAMEN	antériorite	RUB+		antériorite est une nouvelle rubrique

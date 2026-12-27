@@ -1,0 +1,4 @@
+//MO033-034.TXT ANA00033 TO ANA00034
+EXAMEN		TAR	337	nouvelle taille enregistrement : 337
+EXAMEN	Date	RUB+		Date est une nouvelle clé
+EXAMEN	Date	RRN		

@@ -1,0 +1,4 @@
+//MO172-173.TXT ANA00172 TO ANA00173
+TYPECBE		NFI		nouveau fichier
+ECBEPV		NFI		nouveau fichier
+Contrainte_TYPECBE_ECBEPV		NWL	TYPECBE (REFERENCE) et ECBEPV (REFERENCE)	Nouvelle liaison entre les fichiers TYPECBE (REFERENCE) et ECBEPV (REFERENCE)

@@ -1,0 +1,6 @@
+//MO047-048.TXT ANA00047 TO ANA00048
+PATIEN	NMAT	RUB+		NMAT est une nouvelle clé
+PATIEN	NMAT	RUB-		la clé NMAT est supprimée
+Contrainte_PATIEN_EXAMEN		DEL	PATIEN (NMAT) et EXAMEN (NMAT)	Liaison supprimée entre les fichiers PATIEN (NMAT) et EXAMEN (NMAT)
+Contrainte_PATIEN_RENDEZVOUS		DEL	PATIEN (NMAT) et RENDEZVOUS (NMAT)	Liaison supprimée entre les fichiers PATIEN (NMAT) et RENDEZVOUS (NMAT)
+Contrainte_PATIEN_CONSUL		DEL	PATIEN (NMAT) et CONSUL (NMAT)	Liaison supprimée entre les fichiers PATIEN (NMAT) et CONSUL (NMAT)

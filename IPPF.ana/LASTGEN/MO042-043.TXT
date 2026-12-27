@@ -1,0 +1,12 @@
+//MO042-043.TXT ANA00042 TO ANA00043
+ANALYSE		TAR	78	nouvelle taille enregistrement : 78
+ANALYSE	TARIFE	RUB+		TARIFE est une nouvelle rubrique
+CONSUL		TAR	357	nouvelle taille enregistrement : 357
+CONSUL	IDMEDCIN	RUB+		IDMEDCIN est une nouvelle clé
+ECHOGRAPH		TAR	78	nouvelle taille enregistrement : 78
+ECHOGRAPH	TARIFE	RUB+		TARIFE est une nouvelle rubrique
+ECHOGRAPH	NMAT	RUB-		la clé NMAT est supprimée
+TYPECOSULTATTION		TAR	78	nouvelle taille enregistrement : 78
+TYPECOSULTATTION	TARIFE	RUB+		TARIFE est une nouvelle rubrique
+Contrainte_MEDCIN_CONSUL		NWL	MEDCIN (IDMEDCIN) et CONSUL (IDMEDCIN)	Nouvelle liaison entre les fichiers MEDCIN (IDMEDCIN) et CONSUL (IDMEDCIN)
+Contrainte_PATIEN_CAISSE		DEL	PATIEN (NMAT) et CAISSE (NMAT)	Liaison supprimée entre les fichiers PATIEN (NMAT) et CAISSE (NMAT)

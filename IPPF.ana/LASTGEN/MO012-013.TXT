@@ -1,0 +1,4 @@
+//MO012-013.TXT ANA00012 TO ANA00013
+TYPEANALYSE		TAR	87	nouvelle taille enregistrement : 87
+TYPEANALYSE	Date	RUB+		Date est une nouvelle clé
+Contrainte_DATE_TYPEANALYSE		NWL	DATE (Date) et TYPEANALYSE (Date)	Nouvelle liaison entre les fichiers DATE (Date) et TYPEANALYSE (Date)

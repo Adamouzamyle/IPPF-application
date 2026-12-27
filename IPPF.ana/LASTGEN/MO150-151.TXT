@@ -1,0 +1,3 @@
+//MO150-151.TXT ANA00150 TO ANA00151
+EXAMEN		TAR	976	nouvelle taille enregistrement : 976
+EXAMEN	CULTURE	RUB+		CULTURE est une nouvelle rubrique

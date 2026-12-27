@@ -1,0 +1,6 @@
+//MO209-210.TXT ANA00209 TO ANA00210
+ANTECEDPATIANT		TAR	994	nouvelle taille enregistrement : 994
+ANTECEDPATIANT	MEDICAUX	TAI+	150	la rubrique MEDICAUX a comme nouvelle taille 201 au lieu de 51
+ANTECEDPATIANT	CHIRURGICAUX	TAI+	150	la rubrique CHIRURGICAUX a comme nouvelle taille 201 au lieu de 51
+ANTECEDPATIANT	FAMILIAUX	TAI+	150	la rubrique FAMILIAUX a comme nouvelle taille 201 au lieu de 51
+ANTECEDPATIANT	AUTRE_Antécédent	TAI+	150	la rubrique AUTRE_Antécédent a comme nouvelle taille 201 au lieu de 51

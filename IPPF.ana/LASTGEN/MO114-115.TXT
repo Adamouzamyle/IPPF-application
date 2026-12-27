@@ -1,0 +1,5 @@
+//MO114-115.TXT ANA00114 TO ANA00115
+EXAMEN		TAR	633	nouvelle taille enregistrement : 633
+EXAMEN	NUMREF	RUB+		NUMREF est une nouvelle rubrique
+NFS		TAR	547	nouvelle taille enregistrement : 547
+NFS	NUMREF	RUB+		NUMREF est une nouvelle rubrique

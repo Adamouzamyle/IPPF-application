@@ -1,0 +1,6 @@
+//MO140-141.TXT ANA00140 TO ANA00141
+ECBU		TAR	230	nouvelle taille enregistrement : 230
+ECBU	LIBELE	RUB+		LIBELE est une nouvelle clé
+ECBU	LIBELE	RUB-		la clé LIBELE est supprimée
+TYPECBU		NFI		nouveau fichier
+Contrainte_TYPECBU_ECBU		NWL	TYPECBU (LIBELE) et ECBU (LIBELE)	Nouvelle liaison entre les fichiers TYPECBU (LIBELE) et ECBU (LIBELE)

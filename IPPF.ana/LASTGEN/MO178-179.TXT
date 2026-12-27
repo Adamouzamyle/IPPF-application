@@ -1,0 +1,3 @@
+//MO178-179.TXT ANA00178 TO ANA00179
+ECBEPV		TAR	1355	nouvelle taille enregistrement : 1355
+ECBEPV	Date	RUB+		Date est une nouvelle rubrique

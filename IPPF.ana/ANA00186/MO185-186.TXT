@@ -1,0 +1,2 @@
+//MO185-186.TXT ANA00185 TO ANA00186
+ECBEPV	MatPV	CLEN*		la rubrique MatPV est maintenant une clé

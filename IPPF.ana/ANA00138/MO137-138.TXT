@@ -1,0 +1,3 @@
+//MO137-138.TXT ANA00137 TO ANA00138
+ECBU		NFI		nouveau fichier
+ECBU		FRN		

@@ -1,0 +1,3 @@
+//MO008-009.TXT ANA00008 TO ANA00009
+PATIENT		TAR	3210	nouvelle taille enregistrement : 3210
+PATIENT	CodePostal	RUB-		la clé CodePostal est supprimée

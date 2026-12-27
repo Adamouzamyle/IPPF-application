@@ -1,0 +1,3 @@
+//MO176-177.TXT ANA00176 TO ANA00177
+TYPECBE		TAR	170	nouvelle taille enregistrement : 170
+TYPECBE	SIG	RUB+		SIG est une nouvelle rubrique

@@ -1,0 +1,3 @@
+//MO210-211.TXT ANA00210 TO ANA00211
+RENDEZVOUS		TAR	253	nouvelle taille enregistrement : 253
+RENDEZVOUS	PONCTUEL	RUB+		PONCTUEL est une nouvelle rubrique

@@ -1,0 +1,2 @@
+//MO028-029.TXT ANA00028 TO ANA00029
+CONSULTATION	Date1	NNR	Date	ATTENTION : la rubrique Date a pour nouveau nom Date1

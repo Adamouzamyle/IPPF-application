@@ -1,0 +1,9 @@
+//MO106-107.TXT ANA00106 TO ANA00107
+CONSUL		TAR	1009	nouvelle taille enregistrement : 1009
+CONSUL	Testionarterielle	NNR	Glycemi	ATTENTION : la rubrique Glycemi a pour nouveau nom Testionarterielle
+CONSUL	MODEPAYEMENT	RUB+		MODEPAYEMENT est une nouvelle rubrique
+EXAMEN		TAR	582	nouvelle taille enregistrement : 582
+EXAMEN	MODEPAYEMENT	RUB+		MODEPAYEMENT est une nouvelle rubrique
+ECHOGRAPH		TAR	129	nouvelle taille enregistrement : 129
+ECHOGRAPH	PRESCRIPTEUR	RUB+		PRESCRIPTEUR est une nouvelle rubrique
+CAISSE		FIC-	CAISSE	Fichier supprimé CAISSE

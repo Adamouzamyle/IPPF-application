@@ -1,0 +1,10 @@
+//MO108-109.TXT ANA00108 TO ANA00109
+RENDEZVOUS		TAR	193	nouvelle taille enregistrement : 193
+RENDEZVOUS	DATEDEBU	NNR	DATEENCOUR	ATTENTION : la rubrique DATEENCOUR a pour nouveau nom DATEDEBU
+RENDEZVOUS	MEDECIN	RUB+		MEDECIN est une nouvelle rubrique
+RENDEZVOUS	NMAT	RUB+		NMAT est une nouvelle clé
+RENDEZVOUS	MOTIFE	RUB-		la rubrique MOTIFE est supprimée
+RENDEZVOUS	IDPATIEN	RUB-		la clé IDPATIEN est supprimée
+RENDEZVOUS	NMAT	RUB-		la clé NMAT est supprimée
+Contrainte_PATIEN_RENDEZVOUS		NWL	PATIEN (NMAT) et RENDEZVOUS (NMAT)	Nouvelle liaison entre les fichiers PATIEN (NMAT) et RENDEZVOUS (NMAT)
+Contrainte_PATIEN_RENDEZVOUS		DEL	PATIEN (NMAT) et RENDEZVOUS (NMAT)	Liaison supprimée entre les fichiers PATIEN (NMAT) et RENDEZVOUS (NMAT)

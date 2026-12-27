@@ -1,0 +1,6 @@
+//MO025-026.TXT ANA00025 TO ANA00026
+ORDONNANCE		NFI		nouveau fichier
+RENDEZVOUS		NFI		nouveau fichier
+Contrainte_PATIEN_ORDONNANCE		NWL	PATIEN (NMAT) et ORDONNANCE (NMAT)	Nouvelle liaison entre les fichiers PATIEN (NMAT) et ORDONNANCE (NMAT)
+Contrainte_PATIEN_RENDEZVOUS		NWL	PATIEN (NMAT) et RENDEZVOUS (NMAT)	Nouvelle liaison entre les fichiers PATIEN (NMAT) et RENDEZVOUS (NMAT)
+ORDONNANCE	Date	RRN		

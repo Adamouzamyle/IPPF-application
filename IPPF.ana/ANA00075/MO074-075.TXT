@@ -1,0 +1,3 @@
+//MO074-075.TXT ANA00074 TO ANA00075
+CONSUL		TAR	896	nouvelle taille enregistrement : 896
+CONSUL	naturebouleen	RUB+		naturebouleen est une nouvelle rubrique

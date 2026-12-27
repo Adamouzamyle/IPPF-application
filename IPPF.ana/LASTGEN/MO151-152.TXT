@@ -1,0 +1,4 @@
+//MO151-152.TXT ANA00151 TO ANA00152
+EXAMEN		TAR	1476	nouvelle taille enregistrement : 1476
+EXAMEN	CULTURE	TAI+	200	la rubrique CULTURE a comme nouvelle taille 301 au lieu de 101
+EXAMEN	CONCLUSION	TAI+	300	la rubrique CONCLUSION a comme nouvelle taille 501 au lieu de 201

@@ -1,0 +1,6 @@
+//MO116-117.TXT ANA00116 TO ANA00117
+CONSUL		TAR	1009	nouvelle taille enregistrement : 1009
+CONSUL	VERSEMENT	RUB-		la rubrique VERSEMENT est supprimée
+EXAMEN		TAR	623	nouvelle taille enregistrement : 623
+EXAMEN	VERSEMENT	RUB-		la rubrique VERSEMENT est supprimée
+CAISE		NFI		nouveau fichier

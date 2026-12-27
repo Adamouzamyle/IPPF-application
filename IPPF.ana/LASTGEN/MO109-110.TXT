@@ -1,0 +1,6 @@
+//MO109-110.TXT ANA00109 TO ANA00110
+PAIEMENT		TAR	131	nouvelle taille enregistrement : 131
+PAIEMENT	SOCIETE	RUB+		SOCIETE est une nouvelle rubrique
+PAIEMENT	PRCAN	RUB+		PRCAN est une nouvelle rubrique
+PAIEMENT	PRCEX	RUB+		PRCEX est une nouvelle rubrique
+PAIEMENT	PRCECHO	RUB+		PRCECHO est une nouvelle rubrique

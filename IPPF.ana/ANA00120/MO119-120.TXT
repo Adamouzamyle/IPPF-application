@@ -1,0 +1,2 @@
+//MO119-120.TXT ANA00119 TO ANA00120
+CONSUL	DAT	CLEN*		la rubrique DAT est maintenant une clé

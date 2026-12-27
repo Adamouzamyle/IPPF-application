@@ -1,0 +1,4 @@
+//MO031-032.TXT ANA00031 TO ANA00032
+CONSUL		TAR	341	nouvelle taille enregistrement : 341
+CONSUL	NMAT	RUB+		NMAT est une nouvelle clé
+Contrainte_PATIEN_CONSUL		NWL	PATIEN (NMAT) et CONSUL (NMAT)	Nouvelle liaison entre les fichiers PATIEN (NMAT) et CONSUL (NMAT)

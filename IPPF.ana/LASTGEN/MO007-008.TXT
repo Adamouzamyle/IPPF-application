@@ -1,0 +1,3 @@
+//MO007-008.TXT ANA00007 TO ANA00008
+PATIENT		TAR	3221	nouvelle taille enregistrement : 3221
+PATIENT	Ages	RUB+		Ages est une nouvelle rubrique

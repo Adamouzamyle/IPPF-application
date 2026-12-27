@@ -1,0 +1,17 @@
+//MO062-063.TXT ANA00062 TO ANA00063
+CONSUL		TAR	783	nouvelle taille enregistrement : 783
+CONSUL	service	NNR	TYPCONSUL	ATTENTION : la rubrique TYPCONSUL a pour nouveau nom service
+CONSUL	OBSERMEDECIN	NNR	OBSER	ATTENTION : la rubrique OBSER a pour nouveau nom OBSERMEDECIN
+CONSUL	antécédentM	RUB+		antécédentM est une nouvelle rubrique
+CONSUL	antEcEdentCH	RUB+		antEcEdentCH est une nouvelle rubrique
+CONSUL	antécédentF	RUB+		antécédentF est une nouvelle rubrique
+CONSUL	auteurant	RUB+		auteurant est une nouvelle rubrique
+CONSUL	Poid	RUB+		Poid est une nouvelle rubrique
+CONSUL	témperatur	RUB+		témperatur est une nouvelle rubrique
+CONSUL	Taille1	RUB+		Taille1 est une nouvelle rubrique
+CONSUL	femmenceint	RUB+		femmenceint est une nouvelle rubrique
+CONSUL	nombreparité	RUB+		nombreparité est une nouvelle rubrique
+CONSUL	methodeaplanifie	RUB+		methodeaplanifie est une nouvelle rubrique
+CONSUL	etatconsultation	RUB+		etatconsultation est une nouvelle rubrique
+CONSUL	OBSERVATIONRECEPTION	RUB+		OBSERVATIONRECEPTION est une nouvelle rubrique
+CONSUL	DATESYSTEM	RUB+		DATESYSTEM est une nouvelle rubrique

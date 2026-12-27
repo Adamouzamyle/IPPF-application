@@ -1,0 +1,9 @@
+//MO003-004.TXT ANA00003 TO ANA00004
+Règlement		TAR	143	nouvelle taille enregistrement : 143
+Règlement	IDModeRèglement	CNW	Chaîne$Entier sur 8 octets	la rubrique IDModeRèglement a pour nouveau type Chaîne
+AgendaEvénement		TAR	904	nouvelle taille enregistrement : 904
+AgendaEvénement	RépétitionDateFin	RUB-		la rubrique RépétitionDateFin est supprimée
+AgendaEvénement	RépétitionTypeFin	RUB-		la rubrique RépétitionTypeFin est supprimée
+CONSULTATION		NFI		nouveau fichier
+SERVICE		NFI		nouveau fichier
+CONSULTATION	DATECONSULT	RRN		

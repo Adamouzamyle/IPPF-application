@@ -1,0 +1,3 @@
+//MO187-188.TXT ANA00187 TO ANA00188
+PV		TAR	844	nouvelle taille enregistrement : 844
+PV	PRESCRIPTEUR	RUB+		PRESCRIPTEUR est une nouvelle rubrique

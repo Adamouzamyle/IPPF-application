@@ -1,0 +1,5 @@
+//MO017-018.TXT ANA00017 TO ANA00018
+ORDONNANCE		TAR	303	nouvelle taille enregistrement : 303
+ORDONNANCE	MEDICAMENT	RUB+		MEDICAMENT est une nouvelle rubrique
+ORDONNANCE	QUNTITE	RUB+		QUNTITE est une nouvelle rubrique
+ORDONNANCE	POSOLOGIE	RUB+		POSOLOGIE est une nouvelle rubrique

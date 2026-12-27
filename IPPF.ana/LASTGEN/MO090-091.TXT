@@ -1,0 +1,4 @@
+//MO090-091.TXT ANA00090 TO ANA00091
+ANAHEMATIE		TAR	231	nouvelle taille enregistrement : 231
+ANAHEMATIE	ANLYSENFS	RUB+		ANLYSENFS est une nouvelle rubrique
+ANAHEMATIE	RESULTAT	NNR	TARIF	ATTENTION : la rubrique TARIF a pour nouveau nom RESULTAT

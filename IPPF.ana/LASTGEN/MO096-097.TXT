@@ -1,0 +1,6 @@
+//MO096-097.TXT ANA00096 TO ANA00097
+NFS		TAR	395	nouvelle taille enregistrement : 395
+NFS	NMAT	RUB+		NMAT est une nouvelle clé
+NFS	PRESCRIPTEUR	RUB+		PRESCRIPTEUR est une nouvelle rubrique
+NFS	TARIF	RUB+		TARIF est une nouvelle rubrique
+Contrainte_PATIEN_NFS		NWL	PATIEN (NMAT) et NFS (NMAT)	Nouvelle liaison entre les fichiers PATIEN (NMAT) et NFS (NMAT)

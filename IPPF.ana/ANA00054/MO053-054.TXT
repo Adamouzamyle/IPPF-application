@@ -1,0 +1,3 @@
+//MO053-054.TXT ANA00053 TO ANA00054
+PATIEN		TAR	990	nouvelle taille enregistrement : 990
+PATIEN	sexe	RUB-		la rubrique sexe est supprimée

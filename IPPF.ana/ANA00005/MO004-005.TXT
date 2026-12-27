@@ -1,0 +1,13 @@
+//MO004-005.TXT ANA00004 TO ANA00005
+PATIENT		TAR	3219	nouvelle taille enregistrement : 3219
+PATIENT	IILE	RUB+		IILE est une nouvelle rubrique
+PATIENT	GROUPESANGUIN	RUB+		GROUPESANGUIN est une nouvelle rubrique
+PATIENT	PROFESSION	RUB+		PROFESSION est une nouvelle rubrique
+PATIENT	SITUATIONFAMILLE	RUB+		SITUATIONFAMILLE est une nouvelle rubrique
+PATIENT	N_ASSURANCE	RUB+		N_ASSURANCE est une nouvelle rubrique
+PATIENT	ANTECEDENTMEDICAUX	RUB+		ANTECEDENTMEDICAUX est une nouvelle rubrique
+PATIENT	ANTECEDENTFAMILLE	RUB+		ANTECEDENTFAMILLE est une nouvelle rubrique
+PATIENT	ANTECEDENTCHURIGICAUX	RUB+		ANTECEDENTCHURIGICAUX est une nouvelle rubrique
+PATIENT	AUTREANTECEDENT	RUB+		AUTREANTECEDENT est une nouvelle rubrique
+PATIENT	Type	RUB-		la clé Type est supprimée
+PATIENT	ModifiéLe	RUB-		la rubrique ModifiéLe est supprimée

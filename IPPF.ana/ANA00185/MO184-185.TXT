@@ -1,0 +1,4 @@
+//MO184-185.TXT ANA00184 TO ANA00185
+ECBEPV		TAR	3318	nouvelle taille enregistrement : 3318
+ECBEPV	DatePV	RUB+		DatePV est une nouvelle rubrique
+ECBEPV	MatPV	RUB+		MatPV est une nouvelle rubrique

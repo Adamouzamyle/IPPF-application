@@ -1,0 +1,21 @@
+//MO186-187.TXT ANA00186 TO ANA00187
+ECBE		NNF*	ECBEPV	nouveau nom ECBE
+ECBE		TAR	2143	nouvelle taille enregistrement : 2143
+ECBE	MatPV	RUB-		la clé MatPV est supprimée
+ECBE	LEUCOCYTES	RUB-		la rubrique LEUCOCYTES est supprimée
+ECBE	HEMATIES	RUB-		la rubrique HEMATIES est supprimée
+ECBE	LEVURES_PAR	RUB-		la rubrique LEVURES_PAR est supprimée
+ECBE	CELLULES_EPITHELIALES	RUB-		la rubrique CELLULES_EPITHELIALES est supprimée
+ECBE	TRICHOMONAS_VAGINALIS	RUB-		la rubrique TRICHOMONAS_VAGINALIS est supprimée
+ECBE	MOBILUNCUS	RUB-		la rubrique MOBILUNCUS est supprimée
+ECBE	CLUE_CELL	RUB-		la rubrique CLUE_CELL est supprimée
+ECBE	BACILLES_GRAM_POSITIF	RUB-		la rubrique BACILLES_GRAM_POSITIF est supprimée
+ECBE	BACILLES_GRAM_NEGATIF	RUB-		la rubrique BACILLES_GRAM_NEGATIF est supprimée
+ECBE	COCCI_GRAM_POSITIF	RUB-		la rubrique COCCI_GRAM_POSITIF est supprimée
+ECBE	FLORE_DE_DODERLEIN	RUB-		la rubrique FLORE_DE_DODERLEIN est supprimée
+ECBE	GARDNELLA_VAGINALIS	RUB-		la rubrique GARDNELLA_VAGINALIS est supprimée
+ECBE	CONCLUSION2	RUB-		la rubrique CONCLUSION2 est supprimée
+ECBE	DatePV	RUB-		la rubrique DatePV est supprimée
+PV		NFI		nouveau fichier
+ECBE		FRN		
+PV	Date	RRN		

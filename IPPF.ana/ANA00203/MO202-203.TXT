@@ -1,0 +1,4 @@
+//MO202-203.TXT ANA00202 TO ANA00203
+ANTECEDPATIANT		TAR	394	nouvelle taille enregistrement : 394
+ANTECEDPATIANT	AUTRE_Antécédent	RUB+		AUTRE_Antécédent est une nouvelle rubrique
+ANTECEDPATIANT	NUMPAT	RUB+		NUMPAT est une nouvelle rubrique

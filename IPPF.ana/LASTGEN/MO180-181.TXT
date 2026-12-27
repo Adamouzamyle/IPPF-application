@@ -1,0 +1,6 @@
+//MO180-181.TXT ANA00180 TO ANA00181
+ECBEPV		TAR	3206	nouvelle taille enregistrement : 3206
+ECBEPV	CULTURE_BACTERIOLOGIQUE	TAI+	450	la rubrique CULTURE_BACTERIOLOGIQUE a comme nouvelle taille 501 au lieu de 51
+ECBEPV	ANTIBIOGRAMME	TAI+	450	la rubrique ANTIBIOGRAMME a comme nouvelle taille 501 au lieu de 51
+ECBEPV	CONCLUSION	TAI+	450	la rubrique CONCLUSION a comme nouvelle taille 501 au lieu de 51
+ECBEPV	CONCLUSION2	TAI+	450	la rubrique CONCLUSION2 a comme nouvelle taille 501 au lieu de 51

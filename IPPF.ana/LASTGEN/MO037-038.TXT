@@ -1,0 +1,3 @@
+//MO037-038.TXT ANA00037 TO ANA00038
+PATIEN		TAR	477	nouvelle taille enregistrement : 477
+PATIEN	CIVILITE	RUB+		CIVILITE est une nouvelle rubrique

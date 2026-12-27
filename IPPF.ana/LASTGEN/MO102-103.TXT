@@ -1,0 +1,3 @@
+//MO102-103.TXT ANA00102 TO ANA00103
+NFS		TAR	496	nouvelle taille enregistrement : 496
+NFS	TYPEXAMEN	RUB+		TYPEXAMEN est une nouvelle rubrique

@@ -1,0 +1,25 @@
+//MO203-204.TXT ANA00203 TO ANA00204
+CONSUL		TAR	3267	nouvelle taille enregistrement : 3267
+CONSUL	OBSERVATIONRECEPTION	TAI+	1450	la rubrique OBSERVATIONRECEPTION a comme nouvelle taille 1501 au lieu de 51
+CONSUL	OBSERVATIONMEDCIN	TAI+	1450	la rubrique OBSERVATIONMEDCIN a comme nouvelle taille 1501 au lieu de 51
+CONSUL	DIAGNO	RUB-		la rubrique DIAGNO est supprimée
+CONSUL	antécédentM	RUB-		la rubrique antécédentM est supprimée
+CONSUL	antEcEdentCH	RUB-		la rubrique antEcEdentCH est supprimée
+CONSUL	antécédentF	RUB-		la rubrique antécédentF est supprimée
+CONSUL	auteurant	RUB-		la rubrique auteurant est supprimée
+CONSUL	Poid	RUB-		la rubrique Poid est supprimée
+CONSUL	témperatur	RUB-		la rubrique témperatur est supprimée
+CONSUL	Taille1	RUB-		la rubrique Taille1 est supprimée
+CONSUL	femmenceint	RUB-		la rubrique femmenceint est supprimée
+CONSUL	nombreparité	RUB-		la rubrique nombreparité est supprimée
+CONSUL	methodeaplanifie	RUB-		la rubrique methodeaplanifie est supprimée
+CONSUL	Nature	RUB-		la rubrique Nature est supprimée
+CONSUL	DATESYSTEM	RUB-		la rubrique DATESYSTEM est supprimée
+CONSUL	partener	RUB-		la rubrique partener est supprimée
+CONSUL	Testionarterielle	RUB-		la rubrique Testionarterielle est supprimée
+CONSUL	consultation	RUB-		la rubrique consultation est supprimée
+CONSUL	naturebouleen	RUB-		la rubrique naturebouleen est supprimée
+CONSUL	etatconsultation	RUB-		la rubrique etatconsultation est supprimée
+CONSUL	répomedica	RUB-		la rubrique répomedica est supprimée
+CONSUL	MODEPAYEMENT	RUB-		la rubrique MODEPAYEMENT est supprimée
+CONSUL	VERSEMENT2	RUB-		la rubrique VERSEMENT2 est supprimée

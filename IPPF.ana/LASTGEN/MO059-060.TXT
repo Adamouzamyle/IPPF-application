@@ -1,0 +1,8 @@
+//MO059-060.TXT ANA00059 TO ANA00060
+RENDEZVOUS	NMAT	RUB+		NMAT est une nouvelle clé
+RENDEZVOUS	NMAT	RUB-		la clé NMAT est supprimée
+EXAMEN		TAR	404	nouvelle taille enregistrement : 404
+EXAMEN	IDPATIEN	RUB+		IDPATIEN est une nouvelle clé
+Contrainte_PATIEN_CONSUL		NWL	PATIEN (NMAT) et CONSUL (NMAT)	Nouvelle liaison entre les fichiers PATIEN (NMAT) et CONSUL (NMAT)
+Contrainte_PATIEN_EXAMEN		NWL	PATIEN (NMAT) et EXAMEN (IDPATIEN)	Nouvelle liaison entre les fichiers PATIEN (NMAT) et EXAMEN (IDPATIEN)
+Contrainte_PATIEN_RENDEZVOUS		NWL	PATIEN (NMAT) et RENDEZVOUS (NMAT)	Nouvelle liaison entre les fichiers PATIEN (NMAT) et RENDEZVOUS (NMAT)

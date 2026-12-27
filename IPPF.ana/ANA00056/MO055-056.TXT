@@ -1,0 +1,4 @@
+//MO055-056.TXT ANA00055 TO ANA00056
+Contrainte_PATIEN_EXAMEN		DEL	PATIEN (NMAT) et EXAMEN (NMAT)	Liaison supprimée entre les fichiers PATIEN (NMAT) et EXAMEN (NMAT)
+Contrainte_PATIEN_CONSUL		DEL	PATIEN (NMAT) et CONSUL (NMAT)	Liaison supprimée entre les fichiers PATIEN (NMAT) et CONSUL (NMAT)
+Contrainte_PATIEN_RENDEZVOUS		DEL	PATIEN (IDPATIEN) et RENDEZVOUS (IDPATIEN)	Liaison supprimée entre les fichiers PATIEN (IDPATIEN) et RENDEZVOUS (IDPATIEN)

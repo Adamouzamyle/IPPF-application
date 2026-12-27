@@ -1,0 +1,4 @@
+//MO009-010.TXT ANA00009 TO ANA00010
+PATIENT		TAR	3000	nouvelle taille enregistrement : 3000
+PATIENT	Pays	RUB-		la rubrique Pays est supprimée
+PATIENT	Observations	RUB-		la rubrique Observations est supprimée

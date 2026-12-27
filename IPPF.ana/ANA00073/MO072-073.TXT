@@ -1,0 +1,3 @@
+//MO072-073.TXT ANA00072 TO ANA00073
+CONSUL		TAR	895	nouvelle taille enregistrement : 895
+CONSUL	consultation	RUB+		consultation est une nouvelle rubrique

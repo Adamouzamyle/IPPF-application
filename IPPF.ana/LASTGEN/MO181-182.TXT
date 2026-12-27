@@ -1,0 +1,2 @@
+//MO181-182.TXT ANA00181 TO ANA00182
+ECBEPV	MAT	CLEN*		la rubrique MAT est maintenant une clé

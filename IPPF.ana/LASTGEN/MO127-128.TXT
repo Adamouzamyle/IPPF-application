@@ -1,0 +1,9 @@
+//MO127-128.TXT ANA00127 TO ANA00128
+RENDEZVOUS		TAR	202	nouvelle taille enregistrement : 202
+RENDEZVOUS	IDPATIEN	RUB+		IDPATIEN est une nouvelle clé
+EXAMEN	NMAT	RUB+		NMAT est une nouvelle rubrique
+EXAMEN	NMAT	RUB-		la clé NMAT est supprimée
+NFS	NMAT	RUB+		NMAT est une nouvelle rubrique
+NFS	NMAT	RUB-		la clé NMAT est supprimée
+Contrainte_PATIEN_RENDEZVOUS		NWL	PATIEN (IDPATIEN) et RENDEZVOUS (IDPATIEN)	Nouvelle liaison entre les fichiers PATIEN (IDPATIEN) et RENDEZVOUS (IDPATIEN)
+Contrainte_PATIEN_NFS		DEL	PATIEN (NMAT) et NFS (NMAT)	Liaison supprimée entre les fichiers PATIEN (NMAT) et NFS (NMAT)

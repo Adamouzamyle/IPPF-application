@@ -1,0 +1,4 @@
+//MO075-076.TXT ANA00075 TO ANA00076
+CONSUL		TAR	947	nouvelle taille enregistrement : 947
+CONSUL	Nature	NNR	etatconsultation	ATTENTION : la rubrique etatconsultation a pour nouveau nom Nature
+CONSUL	etatconsultation	RUB+		etatconsultation est une nouvelle rubrique

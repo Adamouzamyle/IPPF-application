@@ -1,0 +1,5 @@
+//MO011-012.TXT ANA00011 TO ANA00012
+TYPEANALYSE		TAR	78	nouvelle taille enregistrement : 78
+TYPEANALYSE	Date	RUB-		la clé Date est supprimée
+DATE		NFI		nouveau fichier
+DATE	Date	RRN		

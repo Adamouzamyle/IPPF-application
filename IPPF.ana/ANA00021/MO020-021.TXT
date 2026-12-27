@@ -1,0 +1,7 @@
+//MO020-021.TXT ANA00020 TO ANA00021
+EXEMENTMEDICAL		TAR	260	nouvelle taille enregistrement : 260
+EXEMENTMEDICAL	MONTANT	CNW	Entier sur 4 octets$Chaîne	la rubrique MONTANT a pour nouveau type Entier sur 4 octets
+EXEMENTMEDICAL	VERSEMENT	RUB+		VERSEMENT est une nouvelle rubrique
+CONSULTATION		TAR	727	nouvelle taille enregistrement : 727
+CONSULTATION	MONTANT	RUB+		MONTANT est une nouvelle rubrique
+CONSULTATION	VERSEMENT	RUB+		VERSEMENT est une nouvelle rubrique

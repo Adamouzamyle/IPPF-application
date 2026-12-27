@@ -1,0 +1,3 @@
+//MO175-176.TXT ANA00175 TO ANA00176
+TYPECBE	Réf	RUB+		Réf est une nouvelle rubrique
+TYPECBE	REFERENCE	RUB-		la clé REFERENCE est supprimée

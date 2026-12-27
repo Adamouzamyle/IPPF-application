@@ -1,0 +1,28 @@
+//MO198-199.TXT ANA00198 TO ANA00199
+ANALYSE		FCNX+	Connexion à 'NOHOWA'	
+TYPEANALYSE		FCNX+	Connexion à 'NOHOWA'	
+ORDONNANCE		FCNX+	Connexion à 'NOHOWA'	
+PATIEN		FCNX+	Connexion à 'NOHOWA'	
+RENDEZVOUS		FCNX+	Connexion à 'NOHOWA'	
+CONSUL		FCNX+	Connexion à 'NOHOWA'	
+EXAMEN		FCNX+	Connexion à 'NOHOWA'	
+MEDCIN		FCNX+	Connexion à 'NOHOWA'	
+MEDOC		FCNX+	Connexion à 'NOHOWA'	
+ECHOGRAPH		FCNX+	Connexion à 'NOHOWA'	
+SERVICES		FCNX+	Connexion à 'NOHOWA'	
+PLANIFICATION		FCNX+	Connexion à 'NOHOWA'	
+TYPANAHEMATIE		FCNX+	Connexion à 'NOHOWA'	
+ANAHEMATIE		FCNX+	Connexion à 'NOHOWA'	
+POSOLOGIE		FCNX+	Connexion à 'NOHOWA'	
+NFS		FCNX+	Connexion à 'NOHOWA'	
+MOTIFCONSULTATION		FCNX+	Connexion à 'NOHOWA'	
+SOCIETE		FCNX+	Connexion à 'NOHOWA'	
+CAISE		FCNX+	Connexion à 'NOHOWA'	
+SYBOL		FCNX+	Connexion à 'NOHOWA'	
+TYPECBE		FCNX+	Connexion à 'NOHOWA'	
+ECBE		FCNX+	Connexion à 'NOHOWA'	
+PV		FCNX+	Connexion à 'NOHOWA'	
+KAOP		FCNX+	Connexion à 'NOHOWA'	
+VPHS		NFI		nouveau fichier
+VENTEPHARMACIE		FIC-	VENTEPHARMACIE	Fichier supprimé VENTEPHARMACIE
+Connexion à 'NOHOWA'		CNX+		

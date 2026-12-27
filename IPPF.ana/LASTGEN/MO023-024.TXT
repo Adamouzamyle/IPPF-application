@@ -1,0 +1,9 @@
+//MO023-024.TXT ANA00023 TO ANA00024
+PATIEN		NFI		nouveau fichier
+Règlement		FIC-	Règlement	Fichier supprimé Règlement
+PATIENT		FIC-	PATIENT	Fichier supprimé PATIENT
+Contrainte_PATIENT_CONSULTATION		DEL	PATIENT (NMATRICULE) et CONSULTATION (NMATRICULE)	Liaison supprimée entre les fichiers PATIENT (NMATRICULE) et CONSULTATION (NMATRICULE)
+Contrainte_PATIENT_ANALYSE		DEL	PATIENT (NMATRICULE) et EXEMENTMEDICAL (NMATRICULE)	Liaison supprimée entre les fichiers PATIENT (NMATRICULE) et EXEMENTMEDICAL (NMATRICULE)
+Contrainte_PATIENT_Règlement		DEL	PATIENT (NMATRICULE) et Règlement (NMATRICULE)	Liaison supprimée entre les fichiers PATIENT (NMATRICULE) et Règlement (NMATRICULE)
+Contrainte_PATIENT_AgendaEvénement		DEL	PATIENT (NMATRICULE) et AgendaEvénement (NMATRICULE)	Liaison supprimée entre les fichiers PATIENT (NMATRICULE) et AgendaEvénement (NMATRICULE)
+Contrainte_PATIENT_ORDONNANCE		DEL	PATIENT (NMATRICULE) et ORDONNANCE (NMATRICULE)	Liaison supprimée entre les fichiers PATIENT (NMATRICULE) et ORDONNANCE (NMATRICULE)

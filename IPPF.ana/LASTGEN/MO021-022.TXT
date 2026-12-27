@@ -1,0 +1,7 @@
+//MO021-022.TXT ANA00021 TO ANA00022
+EXEMENTMEDICAL		TAR	466	nouvelle taille enregistrement : 466
+EXEMENTMEDICAL	Catégorie	NNR	LIBELEANALYSE	ATTENTION : la clé LIBELEANALYSE a pour nouveau nom Catégorie
+EXEMENTMEDICAL	Catégorie	TAI+	206	la rubrique Catégorie a comme nouvelle taille 257 au lieu de 51
+TYPEANALYSE		TAR	36	nouvelle taille enregistrement : 36
+TYPEANALYSE	LIBELEANALYSE	RUB-		la clé LIBELEANALYSE est supprimée
+Contrainte_TYPEANALYSE_ANALYSE		DEL	TYPEANALYSE (LIBELEANALYSE) et EXEMENTMEDICAL (LIBELEANALYSE)	Liaison supprimée entre les fichiers TYPEANALYSE (LIBELEANALYSE) et EXEMENTMEDICAL (LIBELEANALYSE)

@@ -1,0 +1,9 @@
+//MO067-068.TXT ANA00067 TO ANA00068
+CAISSE		TAR	142	nouvelle taille enregistrement : 142
+CAISSE	MONTANT	CNW	Monétaire$Entier non signé sur 4 octets	la rubrique MONTANT a pour nouveau type Monétaire
+CONSUL		TAR	789	nouvelle taille enregistrement : 789
+CONSUL	MONTANT	CNW	Monétaire$Entier non signé sur 4 octets	la rubrique MONTANT a pour nouveau type Monétaire
+EXAMEN		TAR	410	nouvelle taille enregistrement : 410
+EXAMEN	MONTANT	CNW	Monétaire$Entier non signé sur 4 octets	la rubrique MONTANT a pour nouveau type Monétaire
+SERVICES		TAR	78	nouvelle taille enregistrement : 78
+SERVICES	MONTANT	RUB+		MONTANT est une nouvelle rubrique
